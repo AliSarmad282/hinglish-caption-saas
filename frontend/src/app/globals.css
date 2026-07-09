@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --primary: 158 64% 40%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --accent: 210 40% 94%;
+  --accent-foreground: 222 47% 11%;
+  --radius: 0.5rem;
+}
+
+/* Editor redesign (VEED-style): a dark theme, toggleable via
+   ThemeProvider (adds/removes this class on <html>). Only the video
+   editor page currently leans on the darker tones heavily, but the
+   variables are global so any component can opt in. */
+.dark {
+  --background: 222 24% 8%;
+  --foreground: 210 20% 96%;
+  --primary: 158 64% 45%;
+  --primary-foreground: 222 24% 8%;
+  --muted: 222 20% 14%;
+  --muted-foreground: 215 16% 65%;
+  --border: 222 16% 20%;
+  --card: 222 22% 11%;
+  --card-foreground: 210 20% 96%;
+  --accent: 222 18% 17%;
+  --accent-foreground: 210 20% 96%;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
